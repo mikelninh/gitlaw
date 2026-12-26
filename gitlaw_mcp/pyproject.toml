@@ -35,6 +35,10 @@ include = ["gitlaw_mcp*"]
 [tool.ruff]
 line-length = 100
 
+[tool.ruff.lint]
+# Fixed on purpose: newer ruff versions enable many more rules by default.
+select = ["E4", "E7", "E9", "F"]
+
 [tool.ruff.lint.per-file-ignores]
 "server.py" = ["E402"]
 "demo.py" = ["E402"]

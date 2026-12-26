@@ -49,7 +49,7 @@ jobs:
       - name: Install MCP package (no heavy deps for offline tools)
         run: |
           pip install --upgrade pip
-          pip install mcp  # SDK only — verify_citation / lookup / list / related don't need OpenAI/FAISS
+          pip install 'mcp<2'  # SDK only — verify_citation / lookup / list / related don't need OpenAI/FAISS
 
       - name: Build citation graph (required by find_related_paragraphs)
         run: python -m gitlaw_mcp.graph_builder
